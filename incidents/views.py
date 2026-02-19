@@ -36,6 +36,6 @@ class IncidentViewSet(ModelViewSet):
         instance = self.get_object()
 
         if instance.status == "Closed":
-            return Response({"error": "Closed incidents cann't be edited"}, status=400)
+            return Response({"error": "Closed incidents cannot be edited"}, status=400)
 
         return super().update(request, *args, **kwargs)
